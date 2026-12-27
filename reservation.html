@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky | حجز طاولة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Sky.</h2>
+            <ul class="nav-links">
+                <li><a href="index.html#home">الرئيسية</a></li>
+                <li><a href="index.html#about">عن المطعم</a></li>
+                <li><a href="menu.html">قائمة الطعام</a></li>
+                <li><a href="index.html#contact">تواصل معنا</a></li>
+            </ul>
+            <a href="index.html" class="nav-button">العودة للرئيسية</a>
+        </nav>
+    </header>
+
+    <section class="reservation">
+        <h2>احجز طاولتك</h2>
+        <form id="reservationForm">
+            <input type="text" placeholder="اسمك" required>
+            <input type="tel" placeholder="رقم الهاتف" required>
+            <input type="date" required>
+            <button type="submit">تأكيد الحجز</button>
+        </form>
+        <p id="message"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

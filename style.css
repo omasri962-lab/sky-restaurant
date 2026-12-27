@@ -1,0 +1,292 @@
+﻿/* 1. General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f8f7f2;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* 2. Header & Navbar */
+header {
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #87CEEB;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+    .nav-links a {
+        text-decoration: none;
+        color: #333;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+        .nav-links a:hover {
+            color: #5DADE2;
+        }
+
+.nav-button, .main-button {
+    display: inline-block;
+    background-color: #87CEEB;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-button {
+    padding: 10px 22px;
+    white-space: nowrap;
+}
+
+.main-button {
+    margin-top: 25px;
+    padding: 13px 30px;
+}
+
+    .nav-button:hover, .main-button:hover {
+        background-color: #5DADE2;
+    }
+
+/* 3. Hero */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #87CEEB;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 19px;
+    color: #666;
+}
+
+/* 4. Sections */
+section {
+    padding: 60px 5%;
+}
+
+    section h2 {
+        text-align: center;
+        color: #87CEEB;
+        margin-bottom: 30px;
+        font-size: 30px;
+    }
+
+.about {
+    text-align: center;
+}
+
+/* 5. Menu Cards */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.menu-card {
+    background-color: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+    .menu-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .menu-card h3 {
+        margin: 15px 0;
+    }
+
+    .menu-card p {
+        color: #777;
+    }
+
+    .menu-card span {
+        color: #5DADE2;
+        font-weight: bold;
+    }
+
+/* 6. Reservation */
+.reservation {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+    .reservation h2 {
+        text-align: center;
+        color: #87CEEB;
+        margin-bottom: 25px;
+    }
+
+    .reservation input {
+        display: block;
+        width: 100%;
+        padding: 14px;
+        margin-bottom: 18px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 16px;
+        font-family: inherit;
+    }
+
+        .reservation input:focus {
+            border-color: #87CEEB;
+        }
+
+    .reservation button {
+        width: 100%;
+        padding: 15px;
+        background-color: #87CEEB;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 17px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+        .reservation button:hover {
+            background-color: #5DADE2;
+        }
+
+#message {
+    text-align: center;
+    color: #5DADE2;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* مربع الحجز المنبثق */
+dialog.reservation {
+    margin: auto;
+    width: 90%;
+    border: none;
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,0.5);
+}
+
+.reservation #closeBooking {
+    width: auto;
+    padding: 5px 12px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* 7. Footer */
+footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* 8. Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+        .nav-links a {
+            font-size: 14px;
+        }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .reservation {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+}
+    .menu-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+    .logo-img{
+        width:40px;
+        height:40px;
+        object-fit :cover;
+        border-radius:50px;
+        vertical-align :middle ;
+    }
+.insta-img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 50px;
+    vertical-align: middle;
+}
+.insta-img{
+    color :none;
+    text-decoration:none;
+}
+
